@@ -1,0 +1,286 @@
+{
+ "key": "18e75e31",
+ "stars": 15,
+ "contributions": 118,
+ "repos": 14,
+ "followers": 2,
+ "languages": [
+  [
+   "QML",
+   1966062
+  ],
+  [
+   "Java",
+   976175
+  ],
+  [
+   "Python",
+   930937
+  ],
+  [
+   "JavaScript",
+   234323
+  ],
+  [
+   "Kotlin",
+   150634
+  ],
+  [
+   "HTML",
+   139018
+  ],
+  [
+   "Lua",
+   56117
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 25,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 26,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 8,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "FlameOutAndroid",
+   "url": "https://github.com/Collalaoo/FlameOutAndroid",
+   "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mango-noctalia-dotfiles",
+   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
+   "text": "mangowm lazy dots",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "mango-layouts",
+   "url": "https://github.com/Collalaoo/mango-layouts",
+   "text": "Noctalia v5 plugin for switching MangoWM tiling layouts with live previews and IPC sync",
+   "fork": false,
+   "stars": 3,
+   "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "opencode-config",
+   "url": "https://github.com/Collalaoo/opencode-config",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hyprland-end4-dotfiles",
+   "url": "https://github.com/Collalaoo/hyprland-end4-dotfiles",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "dots-mangowm",
+   "url": "https://github.com/Collalaoo/dots-mangowm",
+   "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
+   "fork": false,
+   "stars": 2,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "OneUIExpressiveQS",
+   "url": "https://github.com/Collalaoo/OneUIExpressiveQS",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Alternative-A2DP-Dashboard-copy",
+   "url": "https://github.com/Collalaoo/Alternative-A2DP-Dashboard-copy",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "trusted-search-termux",
+   "url": "https://github.com/Collalaoo/trusted-search-termux",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "caelestia-shell-mango",
+   "url": "https://github.com/Collalaoo/caelestia-shell-mango",
+   "text": "Caelestia shell migrated from Hyprland to MangoWC (WIP)!",
+   "fork": true,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Enchant-MCBE",
+   "url": "https://github.com/Collalaoo/Enchant-MCBE",
+   "text": "Enchant+ for minecraft bedrock edition 1.21.50  support new api ,for more info contact me on my discord or see the tutorial on how to use it in my channel",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "mango-keybinds",
+   "url": "https://github.com/Collalaoo/mango-keybinds",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "mango-noctalia-dotfiles",
+   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
+   "text": "mangowm lazy dots",
+   "fork": false,
+   "stars": 1,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "metaedit",
+   "url": "https://github.com/Collalaoo/metaedit",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "FlameOutAndroid",
+   "url": "https://github.com/Collalaoo/FlameOutAndroid",
+   "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "Collalaoo",
+   "url": "https://github.com/Collalaoo/Collalaoo",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}

@@ -8,9 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Collalaoo/mango-layouts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-layouts-dark.svg"><img src="assets/project-mango-layouts-light.svg" width="49%" alt="mango-layouts"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/opencode-config"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opencode-config-dark.svg"><img src="assets/project-opencode-config-light.svg" width="49%" alt="opencode-config"></picture></a>
-
-<a href="https://github.com/Collalaoo/hyprland-end4-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-hyprland-end4-dotfiles-dark.svg"><img src="assets/project-hyprland-end4-dotfiles-light.svg" width="49%" alt="hyprland-end4-dotfiles"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/dots-mangowm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dots-mangowm-dark.svg"><img src="assets/project-dots-mangowm-light.svg" width="49%" alt="dots-mangowm"></picture></a>
+<a href="https://github.com/Collalaoo/FlameOutAndroid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-flameoutandroid-dark.svg"><img src="assets/project-flameoutandroid-light.svg" width="49%" alt="FlameOutAndroid"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/mango-noctalia-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-noctalia-dotfiles-dark.svg"><img src="assets/project-mango-noctalia-dotfiles-light.svg" width="49%" alt="mango-noctalia-dotfiles"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
