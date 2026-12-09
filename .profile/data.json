@@ -1,6 +1,6 @@
 {
- "key": "1e45e9b2",
- "stars": 15,
+ "key": "e1abcb24",
+ "stars": 17,
  "contributions": 118,
  "repos": 14,
  "followers": 2,
@@ -145,7 +145,7 @@
    "url": "https://github.com/Collalaoo/FlameOutAndroid",
    "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Java",
    "topics": []
   },
@@ -154,7 +154,7 @@
    "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
    "text": "mangowm lazy dots",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Shell",
    "topics": []
   }
@@ -194,6 +194,24 @@
    "fork": false,
    "stars": 2,
    "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "mango-noctalia-dotfiles",
+   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
+   "text": "mangowm lazy dots",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "FlameOutAndroid",
+   "url": "https://github.com/Collalaoo/FlameOutAndroid",
+   "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
    "topics": []
   },
   {
@@ -251,30 +269,12 @@
    "topics": []
   },
   {
-   "name": "mango-noctalia-dotfiles",
-   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
-   "text": "mangowm lazy dots",
-   "fork": false,
-   "stars": 1,
-   "language": "Shell",
-   "topics": []
-  },
-  {
    "name": "metaedit",
    "url": "https://github.com/Collalaoo/metaedit",
    "text": "",
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "FlameOutAndroid",
-   "url": "https://github.com/Collalaoo/FlameOutAndroid",
-   "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
    "topics": []
   },
   {
