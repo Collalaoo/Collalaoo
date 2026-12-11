@@ -1,5 +1,5 @@
 {
- "key": "19300c94",
+ "key": "5debb5c9",
  "stars": 18,
  "contributions": 119,
  "repos": 15,
@@ -19,7 +19,7 @@
   ],
   [
    "Kotlin",
-   269014
+   275758
   ],
   [
    "JavaScript",
@@ -133,9 +133,13 @@
    {
     "c": 1,
     "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
     "today": true
    },
-   null,
    null
   ]
  ],
