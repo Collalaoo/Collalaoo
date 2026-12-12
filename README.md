@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Collalaoo/FlameOutAndroid"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-flameoutandroid-dark.svg"><img src="assets/project-flameoutandroid-light.svg" width="49%" alt="FlameOutAndroid"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/mango-noctalia-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-noctalia-dotfiles-dark.svg"><img src="assets/project-mango-noctalia-dotfiles-light.svg" width="49%" alt="mango-noctalia-dotfiles"></picture></a>
+<a href="https://github.com/Collalaoo/mango-noctalia-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-noctalia-dotfiles-dark.svg"><img src="assets/project-mango-noctalia-dotfiles-light.svg" width="49%" alt="mango-noctalia-dotfiles"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/localsend-tap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-localsend-tap-dark.svg"><img src="assets/project-localsend-tap-light.svg" width="49%" alt="localsend-tap"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
@@ -16,6 +16,6 @@
 
 <a href="https://github.com/Collalaoo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="All repositories"></picture></a>
 
-<a href="https://chijok.github.io/github-profile-styler/?from=Collalaoo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with github-profile-styler"></picture></a>
+<a href="https://metawka.github.io/expressive-profile/?from=Collalaoo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credit-dark.svg"><img src="assets/credit-light.svg" width="auto" alt="Made with Expressive Profile"></picture></a>
 
 </div>
