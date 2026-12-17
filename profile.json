@@ -5,8 +5,8 @@
   "seedFromAvatar": false,
   "theme": "oneui",
   "scheme": "tonalSpot",
-  "motion": true,
-  "iconFill": true,
+  "motion": false,
+  "iconFill": false,
   "order": [
     "hero",
     "socials",

@@ -8,7 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Collalaoo/mango-noctalia-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-noctalia-dotfiles-dark.svg"><img src="assets/project-mango-noctalia-dotfiles-light.svg" width="49%" alt="mango-noctalia-dotfiles"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/localsend-tap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-localsend-tap-dark.svg"><img src="assets/project-localsend-tap-light.svg" width="49%" alt="localsend-tap"></picture></a>
+<a href="https://github.com/Collalaoo/mango-layouts"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-layouts-dark.svg"><img src="assets/project-mango-layouts-light.svg" width="49%" alt="mango-layouts"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/ATVX"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-atvx-dark.svg"><img src="assets/project-atvx-light.svg" width="49%" alt="ATVX"></picture></a>
+
+<a href="https://github.com/Collalaoo/localsend-tap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-localsend-tap-dark.svg"><img src="assets/project-localsend-tap-light.svg" width="49%" alt="localsend-tap"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/opencode-config"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-opencode-config-dark.svg"><img src="assets/project-opencode-config-light.svg" width="49%" alt="opencode-config"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
