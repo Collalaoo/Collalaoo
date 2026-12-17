@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "login": "Collalaoo",
+  "seed": "#5B9FF8",
+  "seedFromAvatar": false,
+  "theme": "oneui",
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "stats",
+    "about",
+    "now",
+    "stack",
+    "levels",
+    "timeline",
+    "projects",
+    "links",
+    "quote",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "now",
+    "levels",
+    "timeline",
+    "links",
+    "quote"
+  ],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "Collalaoo",
+    "subtitle": "I build interfaces and small useful tools.",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Earth"
+      },
+      {
+        "icon": "code",
+        "label": "TypeScript · Python"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Lazy ass"
+      },
+      {
+        "icon": "code",
+        "label": "Full-Stack"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material Design"
+      }
+    ]
+  },
+  "now": {
+    "title": "Now",
+    "items": [
+      {
+        "icon": "rocket_launch",
+        "label": "Building",
+        "text": "github-profile-styler and a few small desktop tools"
+      },
+      {
+        "icon": "school",
+        "label": "Learning",
+        "text": "Rust and motion design"
+      },
+      {
+        "icon": "auto_stories",
+        "label": "Reading",
+        "text": "Refactoring UI"
+      },
+      {
+        "icon": "schedule",
+        "label": "Timezone",
+        "text": "UTC+2, replies in the evening"
+      }
+    ]
+  },
+  "levels": {
+    "title": "Skills",
+    "items": [
+      {
+        "icon": "code",
+        "label": "TypeScript",
+        "value": 90
+      },
+      {
+        "icon": "palette",
+        "label": "Design systems",
+        "value": 80
+      },
+      {
+        "icon": "terminal",
+        "label": "Rust",
+        "value": 55
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Timeline",
+    "items": [
+      {
+        "meta": "2026",
+        "label": "github-profile-styler",
+        "text": "Open-source profile generator with mobile OS themes."
+      },
+      {
+        "meta": "2024",
+        "label": "Frontend in a product team",
+        "text": "Design systems and interfaces used by thousands."
+      },
+      {
+        "meta": "2021",
+        "label": "First public project",
+        "text": "A small tool that grew into a habit of shipping."
+      }
+    ]
+  },
+  "links": {
+    "title": "Writing",
+    "items": [
+      {
+        "meta": "2026",
+        "label": "How the mobile OS themes are built",
+        "url": "https://example.com"
+      },
+      {
+        "meta": "2025",
+        "label": "Designing cards that survive dark mode",
+        "url": "https://example.com"
+      }
+    ]
+  },
+  "quote": {
+    "text": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck"
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:typescript",
+            "label": "TypeScript"
+          },
+          {
+            "icon": "brand:react",
+            "label": "React"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:figma",
+            "label": "Figma"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "",
+        "style": "tonal"
+      }
+    ]
+  }
+}
