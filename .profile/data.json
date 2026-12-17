@@ -1,0 +1,321 @@
+{
+ "key": "cc748bcd",
+ "stars": 21,
+ "contributions": 120,
+ "repos": 17,
+ "followers": 2,
+ "languages": [
+  [
+   "Dart",
+   5446255
+  ],
+  [
+   "QML",
+   1966062
+  ],
+  [
+   "Rust",
+   1248080
+  ],
+  [
+   "Java",
+   976175
+  ],
+  [
+   "Python",
+   930937
+  ],
+  [
+   "Kotlin",
+   317608
+  ],
+  [
+   "JavaScript",
+   234323
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [
+  {
+   "name": "mango-noctalia-dotfiles",
+   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
+   "text": "mangowm lazy dots",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "localsend-tap",
+   "url": "https://github.com/Collalaoo/localsend-tap",
+   "text": "LocalSend with NFC tap to share (experimental)",
+   "fork": false,
+   "stars": 2,
+   "language": "Dart",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "mango-layouts",
+   "url": "https://github.com/Collalaoo/mango-layouts",
+   "text": "Noctalia v5 plugin for switching MangoWM tiling layouts with live previews and IPC sync",
+   "fork": false,
+   "stars": 3,
+   "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "ATVX",
+   "url": "https://github.com/Collalaoo/ATVX",
+   "text": "Android TV toolbox over direct ADB/TCP — Kotlin + Jetpack Compose (Material Expressive)",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "localsend-tap",
+   "url": "https://github.com/Collalaoo/localsend-tap",
+   "text": "LocalSend with NFC tap to share (experimental)",
+   "fork": false,
+   "stars": 2,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "opencode-config",
+   "url": "https://github.com/Collalaoo/opencode-config",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "hyprland-end4-dotfiles",
+   "url": "https://github.com/Collalaoo/hyprland-end4-dotfiles",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "Lua",
+   "topics": []
+  },
+  {
+   "name": "dots-mangowm",
+   "url": "https://github.com/Collalaoo/dots-mangowm",
+   "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
+   "fork": false,
+   "stars": 2,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "mango-noctalia-dotfiles",
+   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
+   "text": "mangowm lazy dots",
+   "fork": false,
+   "stars": 2,
+   "language": "Shell",
+   "topics": []
+  },
+  {
+   "name": "FlameOutAndroid",
+   "url": "https://github.com/Collalaoo/FlameOutAndroid",
+   "text": "Flame Out mod for Mindustry v8 — ported and fixed. Boss-rush/micro-PvE мод для Mindustry v8.",
+   "fork": false,
+   "stars": 2,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "SimpMusic",
+   "url": "https://github.com/Collalaoo/SimpMusic",
+   "text": "A cross-platform music app using YouTube Music for backend",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "OneUIExpressiveQS",
+   "url": "https://github.com/Collalaoo/OneUIExpressiveQS",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Alternative-A2DP-Dashboard-copy",
+   "url": "https://github.com/Collalaoo/Alternative-A2DP-Dashboard-copy",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "trusted-search-termux",
+   "url": "https://github.com/Collalaoo/trusted-search-termux",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "caelestia-shell-mango",
+   "url": "https://github.com/Collalaoo/caelestia-shell-mango",
+   "text": "Caelestia shell migrated from Hyprland to MangoWC (WIP)!",
+   "fork": true,
+   "stars": 1,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "Enchant-MCBE",
+   "url": "https://github.com/Collalaoo/Enchant-MCBE",
+   "text": "Enchant+ for minecraft bedrock edition 1.21.50  support new api ,for more info contact me on my discord or see the tutorial on how to use it in my channel",
+   "fork": true,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "mango-keybinds",
+   "url": "https://github.com/Collalaoo/mango-keybinds",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Luau",
+   "topics": []
+  },
+  {
+   "name": "metaedit",
+   "url": "https://github.com/Collalaoo/metaedit",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Collalaoo",
+   "url": "https://github.com/Collalaoo/Collalaoo",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
