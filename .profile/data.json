@@ -1,7 +1,7 @@
 {
- "key": "38335418",
- "stars": 22,
- "contributions": 134,
+ "key": "8412326d",
+ "stars": 23,
+ "contributions": 144,
  "repos": 17,
  "followers": 2,
  "languages": [
@@ -11,15 +11,15 @@
   ],
   [
    "QML",
-   4880620
+   4884058
   ],
   [
    "Rust",
-   1356940
+   1396414
   ],
   [
    "Python",
-   1115090
+   1126240
   ],
   [
    "Java",
@@ -27,7 +27,7 @@
   ],
   [
    "JavaScript",
-   346851
+   349263
   ],
   [
    "Kotlin",
@@ -35,43 +35,6 @@
   ]
  ],
  "days": [
-  [
-   {
-    "c": 1,
-    "day": 6,
-    "today": false
-   },
-   {
-    "c": 4,
-    "day": 7,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 8,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 9,
-    "today": false
-   },
-   {
-    "c": 1,
-    "day": 10,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 11,
-    "today": false
-   },
-   {
-    "c": 0,
-    "day": 12,
-    "today": false
-   }
-  ],
   [
    {
     "c": 0,
@@ -141,15 +104,28 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 7,
     "day": 26,
-    "today": true
+    "today": false
    }
+  ],
+  [
+   {
+    "c": 3,
+    "day": 27,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 3
+  "current": 4,
+  "longest": 4
  },
  "pins": [
   {
@@ -172,6 +148,15 @@
   }
  ],
  "all": [
+  {
+   "name": "dots-mangowm",
+   "url": "https://github.com/Collalaoo/dots-mangowm",
+   "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
+   "fork": false,
+   "stars": 3,
+   "language": "QML",
+   "topics": []
+  },
   {
    "name": "mango-layouts",
    "url": "https://github.com/Collalaoo/mango-layouts",
@@ -233,15 +218,6 @@
    "fork": false,
    "stars": 2,
    "language": "Lua",
-   "topics": []
-  },
-  {
-   "name": "dots-mangowm",
-   "url": "https://github.com/Collalaoo/dots-mangowm",
-   "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
-   "fork": false,
-   "stars": 2,
-   "language": "QML",
    "topics": []
   },
   {
