@@ -8,7 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/Collalaoo/mango-noctalia-dotfiles"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-mango-noctalia-dotfiles-dark.svg"><img src="assets/project-mango-noctalia-dotfiles-light.svg" width="49%" alt="mango-noctalia-dotfiles"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/localsend-tap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-localsend-tap-dark.svg"><img src="assets/project-localsend-tap-light.svg" width="49%" alt="localsend-tap"></picture></a>
+<a href="https://github.com/Collalaoo/localsend-tap"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-localsend-tap-dark.svg"><img src="assets/project-localsend-tap-light.svg" width="49%" alt="localsend-tap"></picture></a>&nbsp;<a href="https://github.com/Collalaoo/dots-mangowm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-dots-mangowm-dark.svg"><img src="assets/project-dots-mangowm-light.svg" width="49%" alt="dots-mangowm"></picture></a>
+
+<a href="https://github.com/Collalaoo/a30s-ksu-susfs-a307fn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-a30s-ksu-susfs-a307fn-dark.svg"><img src="assets/project-a30s-ksu-susfs-a307fn-light.svg" width="49%" alt="a30s-ksu-susfs-a307fn"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 

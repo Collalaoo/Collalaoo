@@ -1,6 +1,6 @@
 {
- "key": "d0da025e",
- "stars": 23,
+ "key": "c6fe0023",
+ "stars": 24,
  "contributions": 145,
  "repos": 17,
  "followers": 2,
@@ -113,9 +113,13 @@
    {
     "c": 4,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -129,21 +133,30 @@
  },
  "pins": [
   {
-   "name": "mango-noctalia-dotfiles",
-   "url": "https://github.com/Collalaoo/mango-noctalia-dotfiles",
-   "text": "mangowm lazy dots",
-   "fork": false,
-   "stars": 2,
-   "language": "Shell",
-   "topics": []
-  },
-  {
    "name": "localsend-tap",
    "url": "https://github.com/Collalaoo/localsend-tap",
    "text": "LocalSend with NFC tap to share (experimental)",
    "fork": false,
    "stars": 2,
    "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "dots-mangowm",
+   "url": "https://github.com/Collalaoo/dots-mangowm",
+   "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
+   "fork": false,
+   "stars": 3,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "a30s-ksu-susfs-a307fn",
+   "url": "https://github.com/Collalaoo/a30s-ksu-susfs-a307fn",
+   "text": "Samsung A30s (SM-A307FN) OneUI 3.1 / Android 11, kernel 4.4.177-22825772: KernelSU-Next legacy-susfs + SUSFS build (GitHub Actions)",
+   "fork": false,
+   "stars": 2,
+   "language": null,
    "topics": []
   }
  ],
@@ -239,6 +252,15 @@
    "topics": []
   },
   {
+   "name": "Collalaoo",
+   "url": "https://github.com/Collalaoo/Collalaoo",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
    "name": "Alternative-A2DP-Dashboard-copy",
    "url": "https://github.com/Collalaoo/Alternative-A2DP-Dashboard-copy",
    "text": "",
@@ -290,15 +312,6 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "Collalaoo",
-   "url": "https://github.com/Collalaoo/Collalaoo",
-   "text": "My GitHub profile",
-   "fork": false,
-   "stars": 0,
-   "language": null,
    "topics": []
   }
  ]
