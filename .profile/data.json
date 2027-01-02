@@ -1,5 +1,5 @@
 {
- "key": "fe99e2f5",
+ "key": "1792197c",
  "stars": 24,
  "contributions": 149,
  "repos": 17,
@@ -10,28 +10,28 @@
    5446255
   ],
   [
-   "QML",
-   4886705
-  ],
-  [
    "Rust",
    1395726
-  ],
-  [
-   "Python",
-   1133931
   ],
   [
    "Java",
    976175
   ],
   [
+   "Python",
+   875177
+  ],
+  [
    "JavaScript",
-   349263
+   169334
   ],
   [
    "Kotlin",
    166974
+  ],
+  [
+   "HTML",
+   160418
   ]
  ],
  "days": [
@@ -138,13 +138,17 @@
    {
     "c": 0,
     "day": 1,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 2,
+    "today": true
+   }
   ]
  ],
  "streak": {
-  "current": 2,
+  "current": 0,
   "longest": 5
  },
  "pins": [
@@ -163,7 +167,7 @@
    "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
    "fork": false,
    "stars": 3,
-   "language": "QML",
+   "language": "Shell",
    "topics": []
   },
   {
@@ -183,7 +187,7 @@
    "text": "Port of end-4/dots-hyprland (15★) to MangoWM",
    "fork": false,
    "stars": 3,
-   "language": "QML",
+   "language": "Shell",
    "topics": []
   },
   {
